@@ -1,0 +1,11 @@
+{
+  "name": "yet-another-skill-source",
+  "owner": { "name": "nev3rfail" },
+  "plugins": [
+    {
+      "name": "decision-making",
+      "source": "./plugins/decision-making",
+      "description": "How an agent decides when the operator hands off authority"
+    }
+  ]
+}

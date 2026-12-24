@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "decision-making",
+  "version": "0.1.0",
+  "description": "How an agent decides when the operator hands off authority",
+  "repository": "https://github.com/nev3rfail/yet-another-skill-source",
+  "license": "MIT"
+}

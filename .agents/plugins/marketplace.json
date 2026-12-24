@@ -1,0 +1,20 @@
+{
+  "name": "yet-another-skill-source",
+  "interface": {
+    "displayName": "Yet Another Skill Source"
+  },
+  "plugins": [
+    {
+      "name": "decision-making",
+      "source": {
+        "source": "local",
+        "path": "./plugins/decision-making"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
